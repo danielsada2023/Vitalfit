@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vital_background">#F7F7F2</color>
+    <color name="vital_surface">#FFFFFFFF</color>
+    <color name="vital_ink">#132326</color>
+    <color name="vital_muted">#64706D</color>
+    <color name="vital_primary">#0E7C66</color>
+    <color name="vital_primary_dark">#083D3B</color>
+    <color name="vital_accent">#FF7A59</color>
+    <color name="vital_lime">#B9E769</color>
+    <color name="vital_blue">#5A8DEE</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>
